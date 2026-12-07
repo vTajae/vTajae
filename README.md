@@ -12,7 +12,7 @@ I stress-test model-generated ML and LLM code for correctness, edge cases, and f
 - **Machine Learning Engineer (contract)** — frontier coding-agent evaluation
 - **AI Benchmark & Evaluation Specialist (contract)** — frontier LLM benchmarking
 - **Full-Stack Developer (consultant)** — custom web apps, APIs, RAG
-- **Instructional Specialist** — full-stack development & cybersecurity
+- **Instructional Specialist** — full-stack development, cybersecurity, and UX/UI
 - **Program Trainer** — full-stack microservices
 
 ## Featured work
