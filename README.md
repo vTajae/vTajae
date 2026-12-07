@@ -18,7 +18,7 @@ I stress-test model-generated ML and LLM code for correctness, edge cases, and f
 ## Featured work
 
 - **[Food4U](https://github.com/vTajae/Food4U)** — AI meal recommendations for people with dietary restrictions and medical conditions. Two independently deployed services: a Remix frontend on Cloudflare (D1, KV) and a FastAPI backend running RAG with LlamaIndex, Qdrant, and Gemini, joined by JWT service-to-service auth. Built solo at a hackathon.
-- **[cf-demo](https://github.com/vTajae/cf-demo)** — Free-tier Cloudflare demo of passkey-owned diagnostic sessions, encrypted conversation storage, and durable analysis of synthetic UNIX/Salt telemetry. It combines a React SPA, Worker gateway, per-session SQLite Durable Objects, Rust/Wasm log scanning, and Workers AI; it does not connect to real machines.
+- **[cf-demo](https://github.com/vTajae/cf-demo)** - Cloudflare demo of passkey-owned diagnostic sessions, encrypted conversation storage, and durable analysis of synthetic UNIX/Salt telemetry. It combines a React SPA, Worker gateway, per-session SQLite Durable Objects, Rust/Wasm log scanning, and Workers AI.
 - **[iseem](https://github.com/vTajae/iseem-back)** — Client-approved financial-data API. FastAPI with repository / service / route layering, OAuth 2.0 integrations for QuickBooks and Plaid, PostgreSQL.
 - **[rusty-worker](https://github.com/vTajae/rusty-worker)** — Rust compiled to WebAssembly and deployed on Cloudflare Workers.
 
